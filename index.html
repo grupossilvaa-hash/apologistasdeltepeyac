@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Dónde Está en la Biblia? — Manual del Catequista Mexicano | Apologistas del Tepeyac</title>
+  <meta name="description" content="Manual con 30 objeciones bíblicas y sus respuestas. Para catequistas mexicanos que quieren responder con seguridad. $169 MXN. Garantía de 7 días." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            parchment: '#FAF5EB',
+            parchment2: '#F3EAD7',
+            oxblood:   '#6B1B2C',
+            oxblood2:  '#4A0F1F',
+            gold:      '#B8860B',
+            gold2:     '#C9A961',
+            terracotta:'#A0522D',
+            ink:       '#2C1810',
+            ink2:      '#4A2E1C',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans:  ['Inter', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 6px 24px -8px rgba(74, 15, 31, .15)',
+            'paper':'0 1px 0 rgba(44, 24, 16, .08), 0 8px 32px -12px rgba(44, 24, 16, .18)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: #FAF5EB;
+      background-image:
+        radial-gradient(circle at 10% 0%, rgba(184,134,11,0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 100%, rgba(107,27,44,0.06) 0%, transparent 40%);
+      color: #2C1810;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    h1, h2, h3, .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .trigger { font-style: italic; }
+    .ornament {
+      display: flex; align-items: center; gap: .75rem;
+      color: #B8860B; font-family: 'Cormorant Garamond', serif;
+    }
+    .ornament::before, .ornament::after {
+      content: ''; flex: 1; height: 1px;
+      background: linear-gradient(to right, transparent, #B8860B, transparent);
+    }
+    .tag {
+      display: inline-flex; align-items: center; gap: .5rem;
+      padding: .35rem .85rem; border-radius: 9999px;
+      background: rgba(184,134,11,.12); color: #6B1B2C;
+      font-size: .75rem; font-weight: 600; letter-spacing: .12em;
+      text-transform: uppercase; border: 1px solid rgba(184,134,11,.25);
+    }
+    details > summary { list-style: none; cursor: pointer; }
+    details > summary::-webkit-details-marker { display: none; }
+    details[open] .faq-icon { transform: rotate(45deg); }
+    .faq-icon { transition: transform .25s ease; }
+    .cta-primary {
+      background: linear-gradient(180deg, #6B1B2C 0%, #4A0F1F 100%);
+      color: #FAF5EB;
+      box-shadow: 0 1px 0 rgba(255,255,255,.15) inset, 0 8px 24px -8px rgba(74,15,31,.55);
+      transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+    }
+    .cta-primary:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .cta-secondary {
+      border: 1px solid #6B1B2C; color: #6B1B2C; background: transparent;
+      transition: background .15s ease, color .15s ease;
+    }
+    .cta-secondary:hover { background: #6B1B2C; color: #FAF5EB; }
+    .check::before {
+      content: '✓'; display: inline-block; width: 1.5rem; height: 1.5rem;
+      line-height: 1.5rem; text-align: center; border-radius: 9999px;
+      background: rgba(184,134,11,.15); color: #6B1B2C;
+      font-weight: 700; margin-right: .65rem; flex-shrink: 0;
+    }
+    .live-dot { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+    .grain {
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence baseFrequency='.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 .2 0 0 0 0 .15 0 0 0 0 .1 0 0 0 .04 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    }
+  </style>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1632217068036245');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1632217068036245&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+<body class="antialiased">
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="sticky top-0 z-50 bg-parchment/85 backdrop-blur border-b border-ink/10">
+    <nav class="max-w-6xl mx-auto px-5 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <span class="text-2xl">✠</span>
+        <span class="font-serif text-xl text-oxblood font-semibold tracking-wide">Apologistas <span class="text-gold">del</span> Tepeyac</span>
+      </a>
+      <ul class="hidden md:flex items-center gap-7 text-sm text-ink2">
+        <li><a href="#manual" class="hover:text-oxblood transition">El Manual</a></li>
+        <li><a href="#nosotros" class="hover:text-oxblood transition">Sobre Nosotros</a></li>
+        <li><a href="#bono" class="hover:text-oxblood transition">Bono</a></li>
+        <li><a href="#faq" class="hover:text-oxblood transition">Preguntas</a></li>
+      </ul>
+      <a href="https://pay.kiwify.com/MFYTfd0" class="cta-primary text-sm font-medium px-5 py-2.5 rounded-full" onclick="fbq('track', 'InitiateCheckout', {value: 169.00, currency: 'MXN', content_name: 'Manual del Catequista Mexicano'});">
+        Quiero el Manual
+      </a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 grain opacity-50 pointer-events-none"></div>
+    <div class="max-w-5xl mx-auto px-5 pt-16 pb-20 md:pt-24 md:pb-28 text-center relative">
+      <span class="tag mb-6">🇲🇽 Para Catequistas Católicos Mexicanos</span>
+
+      <h1 class="font-serif text-4xl md:text-6xl leading-tight text-oxblood mb-6 max-w-4xl mx-auto">
+        Catequista: nunca más te quedes sin respuesta cuando te pregunten <span class="trigger">"¿y eso dónde está en la Biblia?"</span>
+      </h1>
+
+      <p class="text-lg md:text-xl text-ink2 max-w-3xl mx-auto mb-9 leading-relaxed">
+        Lo que la Guadalupana sembró en México, los catequistas lo defendemos hoy con la Biblia. Aprende a responder con seguridad las objeciones más comunes contra la fe católica — y forma catequizandos firmes que no se irán de la Iglesia.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-5">
+        <a href="https://pay.kiwify.com/MFYTfd0" class="cta-primary px-7 py-4 rounded-full font-medium text-base w-full sm:w-auto" onclick="fbq('track', 'InitiateCheckout', {value: 169.00, currency: 'MXN', content_name: 'Manual del Catequista Mexicano'});">
+          Quiero el Manual — $169 MXN
+        </a>
+        <a href="#manual" class="cta-secondary px-7 py-4 rounded-full font-medium text-base w-full sm:w-auto">
+          Ver lo que incluye
+        </a>
+      </div>
+
+      <p class="text-sm text-ink2/70">Garantía de 7 días · Acceso de por vida · Pago seguro</p>
+
+      <div class="inline-flex items-center gap-2 mt-8 px-4 py-2 rounded-full bg-white/60 border border-ink/10 text-sm text-ink2">
+        <span class="w-2 h-2 rounded-full bg-green-600 live-dot"></span>
+        <span><strong>LIVE</strong> — Catequistas leyendo ahora en México</span>
+      </div>
+
+      <div class="ornament mt-14 max-w-2xl mx-auto text-2xl">✠</div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEMA + AGITAÇÃO ============ -->
+  <section class="bg-parchment2/60 border-y border-ink/10">
+    <div class="max-w-5xl mx-auto px-5 py-20 md:py-24">
+      <div class="text-center mb-14">
+        <span class="tag mb-5">El Problema</span>
+        <h2 class="font-serif text-3xl md:text-5xl text-oxblood leading-tight max-w-4xl mx-auto mb-6">
+          Cada vez que un familiar evangélico, un vecino o un catequizando te pregunta <span class="trigger">"¿y eso dónde está en la Biblia?"</span>… ¿sabes responder en ese momento?
+        </h2>
+        <p class="text-lg text-ink2 max-w-2xl mx-auto">
+          Esa pregunta puede generar inseguridad cuando estás enseñando.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5 mb-14">
+        <div class="bg-white rounded-2xl p-7 border border-ink/10 shadow-paper">
+          <div class="text-3xl mb-4">🤐</div>
+          <h3 class="font-serif text-2xl text-oxblood mb-2">Sin respuesta clara</h3>
+          <p class="text-ink2 leading-relaxed">Te puedes quedar sin una respuesta clara — y el silencio se siente como derrota frente a tus catequizandos.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-ink/10 shadow-paper">
+          <div class="text-3xl mb-4">❓</div>
+          <h3 class="font-serif text-2xl text-oxblood mb-2">Duda interior</h3>
+          <p class="text-ink2 leading-relaxed">Puede surgir la duda de si tu explicación es la correcta, o si estás transmitiendo algo incompleto a quienes confían en ti.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-ink/10 shadow-paper">
+          <div class="text-3xl mb-4">🚪</div>
+          <h3 class="font-serif text-2xl text-oxblood mb-2">Catequizandos perdidos</h3>
+          <p class="text-ink2 leading-relaxed">Tus catequizandos pueden quedarse con la versión del otro lado — y mañana ya no están en la parroquia, sino en otra iglesia.</p>
+        </div>
+      </div>
+
+      <!-- Stats box -->
+      <div class="bg-oxblood text-parchment rounded-2xl p-8 md:p-10 shadow-paper relative overflow-hidden">
+        <div class="absolute inset-0 grain opacity-30 pointer-events-none"></div>
+        <div class="grid md:grid-cols-3 gap-8 text-center relative">
+          <div>
+            <div class="font-serif text-5xl md:text-6xl text-gold2 mb-2">42,000</div>
+            <p class="text-sm uppercase tracking-wider text-parchment/80">Pastores evangélicos en México</p>
+          </div>
+          <div class="md:border-x md:border-parchment/15">
+            <div class="font-serif text-5xl md:text-6xl text-gold2 mb-2">20,000</div>
+            <p class="text-sm uppercase tracking-wider text-parchment/80">Sacerdotes católicos atendiendo al 77% del pueblo</p>
+          </div>
+          <div>
+            <div class="font-serif text-5xl md:text-6xl text-gold2 mb-2">88% → 77%</div>
+            <p class="text-sm uppercase tracking-wider text-parchment/80">Caída de católicos en dos décadas</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center max-w-3xl mx-auto mt-14 space-y-5">
+        <p class="text-lg text-ink2 leading-relaxed">
+          Cada catequista que no sabe responder es <strong>una puerta que se queda abierta</strong> para que se vayan. Cada respuesta que se queda en el aire es <strong>un alma menos</strong> en la Iglesia que sembraron los mártires de Cristo Rey.
+        </p>
+        <p class="font-serif text-2xl md:text-3xl text-oxblood">
+          No tiene que ser así. Hay un camino — y la Biblia misma te lo da.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOLUÇÃO ============ -->
+  <section class="py-20 md:py-24">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="text-center mb-14">
+        <span class="tag mb-5">La Solución</span>
+        <h2 class="font-serif text-3xl md:text-5xl text-oxblood leading-tight max-w-4xl mx-auto mb-6">
+          Las objeciones contra la fe católica siguen un patrón
+        </h2>
+        <p class="text-lg text-ink2 max-w-3xl mx-auto leading-relaxed">
+          No son miles de ataques distintos. Son los mismos veinte o treinta — sobre la Virgen, los santos, las imágenes, el papado, el purgatorio, la confesión, la Eucaristía — repetidos con palabras diferentes. Y cada uno tiene respuesta bíblica clara, sacada de la misma Biblia que ellos cargan.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="relative bg-white rounded-2xl p-7 border border-ink/10 shadow-paper">
+          <div class="absolute -top-4 left-7 font-serif text-5xl text-gold/40">01</div>
+          <h3 class="font-serif text-2xl text-oxblood mt-7 mb-3">Conoce las objeciones</h3>
+          <p class="text-ink2 leading-relaxed">Identifica las preguntas más comunes que se hacen hoy en México contra la fe católica.</p>
+        </div>
+        <div class="relative bg-white rounded-2xl p-7 border border-ink/10 shadow-paper">
+          <div class="absolute -top-4 left-7 font-serif text-5xl text-gold/40">02</div>
+          <h3 class="font-serif text-2xl text-oxblood mt-7 mb-3">Aprende las respuestas bíblicas</h3>
+          <p class="text-ink2 leading-relaxed">Ten a la mano el versículo exacto y la explicación para cada objeción.</p>
+        </div>
+        <div class="relative bg-white rounded-2xl p-7 border border-ink/10 shadow-paper">
+          <div class="absolute -top-4 left-7 font-serif text-5xl text-gold/40">03</div>
+          <h3 class="font-serif text-2xl text-oxblood mt-7 mb-3">Enseña con seguridad</h3>
+          <p class="text-ink2 leading-relaxed">Como pidió San Pedro: <em>"Estén siempre preparados para dar razón de su esperanza"</em> (1 Pedro 3,15).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES GRID ============ -->
+  <section id="manual" class="bg-parchment2/60 border-y border-ink/10 py-20 md:py-24">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center mb-14">
+        <span class="tag mb-5">Lo que vas a recibir</span>
+        <h2 class="font-serif text-3xl md:text-5xl text-oxblood leading-tight max-w-4xl mx-auto">
+          ¿Dónde Está en la Biblia? — Manual del Catequista Mexicano
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-8 border border-ink/10 shadow-paper">
+          <div class="text-4xl mb-4">📖</div>
+          <h3 class="font-serif text-2xl text-oxblood mb-3">30 objeciones con respuesta bíblica</h3>
+          <p class="text-ink2 leading-relaxed">Las preguntas más comunes que los hermanos separados hacen hoy en México, con el versículo exacto, la explicación pedagógica y una frase de respuesta para memorizar.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-ink/10 shadow-paper">
+          <div class="text-4xl mb-4">🌹</div>
+          <h3 class="font-serif text-2xl text-oxblood mb-3">Capítulo Guadalupano exclusivo</h3>
+          <p class="text-ink2 leading-relaxed">Respuestas bíblicas a las objeciones sobre la Virgen María, con foco especial en la devoción a Nuestra Señora de Guadalupe. <strong>La Madre que escogió a México defendida con la Palabra.</strong></p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-ink/10 shadow-paper">
+          <div class="text-4xl mb-4">⚔️</div>
+          <h3 class="font-serif text-2xl text-oxblood mb-3">La Voz de los Padres</h3>
+          <p class="text-ink2 leading-relaxed">Apéndice con citas de San Atanasio, San Cipriano y San Agustín que confirman lo que la Iglesia enseña desde el siglo II. Autoridad patrística que cierra cualquier debate.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-ink/10 shadow-paper">
+          <div class="text-4xl mb-4">🗂️</div>
+          <h3 class="font-serif text-2xl text-oxblood mb-3">Cuadro de objeciones por tipo</h3>
+          <p class="text-ink2 leading-relaxed">Organizado para que reconozcas de dónde viene cada pregunta y respondas con el tono adecuado — sin entrar en peleas, sino con firmeza amorosa.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 bg-white/70 rounded-2xl p-5 border border-gold/30 flex items-center gap-4 max-w-2xl mx-auto">
+        <div class="text-3xl">📱</div>
+        <p class="text-ink2"><strong>Acceso desde cualquier lugar</strong> — celular, tableta o computadora. Lleva el manual contigo a la catequesis.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOBRE NOSOTROS ============ -->
+  <section id="nosotros" class="py-20 md:py-24">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="text-center mb-12">
+        <span class="tag mb-5">Quiénes Somos</span>
+        <h2 class="font-serif text-3xl md:text-5xl text-oxblood leading-tight">¿Quién está detrás de este manual?</h2>
+      </div>
+
+      <div class="bg-white rounded-2xl p-8 md:p-10 border border-ink/10 shadow-paper mb-10">
+        <p class="font-serif text-2xl md:text-3xl text-oxblood leading-snug mb-6">
+          Apologistas del Tepeyac es un apostolado de catequistas, teólogos y laicos comprometidos con la defensa de la fe católica en México.
+        </p>
+        <p class="text-lg text-ink2 leading-relaxed mb-5">
+          Nos une una misión sencilla: que ningún catequista mexicano se quede sin respuesta cuando un hermano separado le pregunte <span class="trigger">"¿y eso dónde está en la Biblia?"</span>.
+        </p>
+        <p class="text-ink2 leading-relaxed">
+          Seguimos una tradición antigua de la Iglesia: muchos de los grandes textos apologéticos católicos — desde la <em>Carta a Diogneto</em> del siglo II hasta tratados firmados como <em>"un católico romano"</em> — fueron escritos colectivamente o de forma anónima. <strong>No buscamos protagonismo personal. Buscamos que la Palabra hable más fuerte que cualquier nombre.</strong>
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="bg-parchment2/60 rounded-2xl p-7 border border-ink/10">
+          <div class="text-3xl mb-3">✠</div>
+          <h3 class="font-serif text-xl text-oxblood mb-2">Fidelidad al Magisterio</h3>
+          <p class="text-ink2 leading-relaxed text-sm">Todo lo que enseñamos está alineado con el Catecismo de la Iglesia Católica, los documentos del Concilio Vaticano II y la enseñanza de los Padres.</p>
+        </div>
+        <div class="bg-parchment2/60 rounded-2xl p-7 border border-ink/10">
+          <div class="text-3xl mb-3">📜</div>
+          <h3 class="font-serif text-xl text-oxblood mb-2">Rigor bíblico</h3>
+          <p class="text-ink2 leading-relaxed text-sm">Cada respuesta se sostiene con cita exacta, contexto y explicación. Nada de versículos sueltos sacados de contexto.</p>
+        </div>
+        <div class="bg-parchment2/60 rounded-2xl p-7 border border-ink/10">
+          <div class="text-3xl mb-3">🤝</div>
+          <h3 class="font-serif text-xl text-oxblood mb-2">Firmeza amorosa</h3>
+          <p class="text-ink2 leading-relaxed text-sm">Defendemos la fe sin atacar a las personas. Los hermanos separados son hermanos, no enemigos. La verdad merece ser dicha con claridad.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center text-ink2">
+        <p>¿Tienes dudas, sugerencias o quieres compartir tu experiencia como catequista?</p>
+        <p class="mt-2"><strong>Escríbenos:</strong> <a href="mailto:contacto@apologistasdeltepeyac.com" class="text-oxblood underline decoration-gold/60 underline-offset-4 hover:text-oxblood2">contacto@apologistasdeltepeyac.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BÔNUS ============ -->
+  <section id="bono" class="relative py-20 md:py-24 bg-oxblood text-parchment overflow-hidden">
+    <div class="absolute inset-0 grain opacity-30 pointer-events-none"></div>
+    <div class="max-w-5xl mx-auto px-5 relative">
+      <div class="text-center mb-12">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/20 border border-gold/40 text-gold2 text-xs font-semibold uppercase tracking-widest mb-5">🎁 Bono Exclusivo de Lanzamiento</span>
+        <h2 class="font-serif text-3xl md:text-5xl leading-tight max-w-3xl mx-auto">
+          Plan Pastoral Guadalupano — 30 días hasta el 12 de diciembre
+        </h2>
+        <p class="text-parchment/85 text-lg max-w-3xl mx-auto mt-6 leading-relaxed">
+          Comprando el manual <strong>antes del 12 de noviembre</strong>, recibes el "Plan Pastoral Guadalupano" — un PDF de 40+ páginas con un plan diario de 30 días para preparar el corazón hasta el 12 de diciembre, día de Nuestra Señora de Guadalupe.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
+        <div class="bg-oxblood2/50 border border-parchment/15 rounded-xl p-5 text-center">
+          <div class="text-2xl mb-1">📅</div>
+          <p class="text-xs uppercase tracking-wider text-parchment/65">Inicio</p>
+          <p class="font-serif text-xl text-gold2 mt-1">12 de noviembre</p>
+        </div>
+        <div class="bg-oxblood2/50 border border-parchment/15 rounded-xl p-5 text-center">
+          <div class="text-2xl mb-1">⏱️</div>
+          <p class="text-xs uppercase tracking-wider text-parchment/65">Duración</p>
+          <p class="font-serif text-xl text-gold2 mt-1">30 días (hasta el 12 de diciembre)</p>
+        </div>
+        <div class="bg-oxblood2/50 border border-parchment/15 rounded-xl p-5 text-center">
+          <div class="text-2xl mb-1">📖</div>
+          <p class="text-xs uppercase tracking-wider text-parchment/65">Formato</p>
+          <p class="font-serif text-xl text-gold2 mt-1">PDF descargable (40+ páginas)</p>
+        </div>
+        <div class="bg-oxblood2/50 border border-parchment/15 rounded-xl p-5 text-center">
+          <div class="text-2xl mb-1">🌹</div>
+          <p class="text-xs uppercase tracking-wider text-parchment/65">Incluye</p>
+          <p class="font-serif text-xl text-gold2 mt-1">Vigilia Guadalupana completa</p>
+        </div>
+      </div>
+
+      <div class="bg-oxblood2/40 border border-parchment/15 rounded-2xl p-7 md:p-9 mb-8">
+        <h3 class="font-serif text-2xl text-gold2 mb-5">Lo que vas a aprender:</h3>
+        <ul class="space-y-4 text-parchment/90">
+          <li class="flex items-start"><span class="check"></span><span><strong>Plan diario</strong> con versículo, reflexión guadalupana, pregunta apologética y oración — un nuevo aprendizaje cada día durante 30 días</span></li>
+          <li class="flex items-start"><span class="check"></span><span>Las <strong>objeciones más comunes sobre la Virgen María</strong> y sus respuestas bíblicas distribuidas a lo largo del mes</span></li>
+          <li class="flex items-start"><span class="check"></span><span><strong>Roteiro completo de Vigilia Guadalupana</strong> — para vivirla en familia, parroquia o grupo en la noche del 11 de diciembre</span></li>
+        </ul>
+      </div>
+
+      <div class="bg-gold/15 border border-gold/40 rounded-xl p-5 text-center text-parchment/95 mb-8">
+        El Plan Pastoral queda disponible en tu área de miembros desde el momento de tu compra — para que lo uses este año y todos los años, en cada noviembre que se acerca el 12 de diciembre. <strong>Esta edición no se va a vender por separado después.</strong>
+      </div>
+
+      <div class="text-center">
+        <a href="https://pay.kiwify.com/MFYTfd0" class="inline-block bg-parchment text-oxblood px-8 py-4 rounded-full font-medium hover:bg-gold2 transition" onclick="fbq('track', 'InitiateCheckout', {value: 169.00, currency: 'MXN', content_name: 'Manual del Catequista Mexicano'});">
+          Quiero el manual + el Plan Pastoral
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GARANTIA ============ -->
+  <section class="py-20 md:py-24">
+    <div class="max-w-3xl mx-auto px-5 text-center">
+      <span class="tag mb-5">Sin Riesgo</span>
+      <div class="text-6xl mb-5">🛡️</div>
+      <h2 class="font-serif text-3xl md:text-5xl text-oxblood leading-tight mb-6">
+        Garantía de 7 días — sin preguntas
+      </h2>
+      <p class="text-lg text-ink2 leading-relaxed mb-6">
+        Si en los próximos 7 días después de tu compra sientes que el manual no es lo que esperabas, escribes un correo a <a href="mailto:contacto@apologistasdeltepeyac.com" class="text-oxblood underline decoration-gold/60 underline-offset-4">contacto@apologistasdeltepeyac.com</a> y te devolvemos el <strong>100% de tu dinero</strong>. Sin trámites, sin justificación, sin letra chica.
+      </p>
+      <div class="bg-parchment2/70 border-l-4 border-gold rounded-r-xl p-6 text-left mb-6">
+        <p class="text-ink2 leading-relaxed">
+          <strong>¿Por qué te ofrecemos esto?</strong> Porque sabemos que muchos catequistas en México todavía desconfían de las compras digitales — y con razón. Pero también sabemos lo que pusimos dentro del manual.
+        </p>
+      </div>
+      <p class="font-serif text-2xl text-oxblood">
+        El riesgo es nuestro, no tuyo.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="bg-parchment2/60 border-y border-ink/10 py-20 md:py-24">
+    <div class="max-w-3xl mx-auto px-5">
+      <div class="text-center mb-12">
+        <span class="tag mb-5">Tu Inversión</span>
+        <h2 class="font-serif text-3xl md:text-5xl text-oxblood leading-tight">
+          Todo lo que recibes por $169 MXN
+        </h2>
+      </div>
+
+      <div class="relative bg-white rounded-3xl border-2 border-oxblood shadow-paper overflow-hidden">
+        <div class="absolute top-0 inset-x-0 bg-oxblood text-parchment text-center text-xs uppercase tracking-widest py-2 font-semibold">
+          Oferta de Lanzamiento
+        </div>
+        <div class="pt-14 pb-9 px-6 md:px-10 text-center">
+          <h3 class="font-serif text-2xl md:text-3xl text-oxblood mb-3">
+            ¿Dónde Está en la Biblia?<br/>
+            <span class="text-ink2 text-xl md:text-2xl font-normal">Manual del Catequista Mexicano</span>
+          </h3>
+
+          <div class="my-7">
+            <div class="font-serif text-7xl md:text-8xl text-oxblood leading-none">
+              $169 <span class="text-3xl text-ink2 font-sans align-top">MXN</span>
+            </div>
+            <p class="text-ink2 mt-2">o 6 x $28 MXN sin intereses</p>
+          </div>
+
+          <ul class="text-left space-y-3 max-w-md mx-auto mb-8 text-ink2">
+            <li class="flex items-start"><span class="check"></span><span>El manual completo con las <strong>30 objeciones</strong> más comunes y sus respuestas bíblicas</span></li>
+            <li class="flex items-start"><span class="check"></span><span>El <strong>Capítulo Guadalupano</strong> sobre la Virgen María</span></li>
+            <li class="flex items-start"><span class="check"></span><span>El apéndice <strong>"La Voz de los Padres"</strong> con citas patrísticas</span></li>
+            <li class="flex items-start"><span class="check"></span><span>El cuadro de objeciones por tipo de hermano separado</span></li>
+            <li class="flex items-start"><span class="check"></span><span>Acceso <strong>de por vida</strong> en celular, tableta o computadora</span></li>
+            <li class="flex items-start"><span class="check"></span><span>La <strong>clase en vivo del 13 de diciembre</strong> con el Equipo Apologistas del Tepeyac</span></li>
+            <li class="flex items-start"><span class="check"></span><span>Garantía de 7 días — el riesgo es nuestro</span></li>
+          </ul>
+
+          <a href="https://pay.kiwify.com/MFYTfd0" class="cta-primary inline-block w-full px-8 py-4 rounded-full font-medium text-lg" onclick="fbq('track', 'InitiateCheckout', {value: 169.00, currency: 'MXN', content_name: 'Manual del Catequista Mexicano'});">
+            Quiero el Manual Ahora
+          </a>
+          <p class="text-sm text-ink2/70 mt-4">Pago seguro por Kiwify · Tarjeta · OXXO · SPEI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="py-20 md:py-24">
+    <div class="max-w-3xl mx-auto px-5">
+      <div class="text-center mb-12">
+        <span class="tag mb-5">Preguntas Frecuentes</span>
+        <h2 class="font-serif text-3xl md:text-5xl text-oxblood leading-tight">Resolvemos tus dudas</h2>
+      </div>
+
+      <div class="space-y-3">
+        <details class="bg-white rounded-2xl border border-ink/10 shadow-paper p-6 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-serif text-xl text-oxblood">¿Cómo voy a recibir el manual?</span>
+            <span class="faq-icon text-oxblood text-2xl font-light">+</span>
+          </summary>
+          <p class="mt-4 text-ink2 leading-relaxed">
+            Apenas confirmes el pago, recibes en tu correo electrónico el acceso a la plataforma de miembros, donde podrás descargar el PDF y, después del 12 de diciembre, ver la grabación de la clase en vivo. Funciona en celular, tableta y computadora.
+          </p>
+        </details>
+        <details class="bg-white rounded-2xl border border-ink/10 shadow-paper p-6 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-serif text-xl text-oxblood">¿Por cuánto tiempo tengo acceso?</span>
+            <span class="faq-icon text-oxblood text-2xl font-light">+</span>
+          </summary>
+          <p class="mt-4 text-ink2 leading-relaxed">
+            <strong>Acceso de por vida.</strong> Una vez que compres, el manual y la clase quedan disponibles para siempre en tu cuenta — sin mensualidades, sin renovaciones.
+          </p>
+        </details>
+        <details class="bg-white rounded-2xl border border-ink/10 shadow-paper p-6 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-serif text-xl text-oxblood">¿El lenguaje del manual es muy complejo? Soy catequista, no teólogo.</span>
+            <span class="faq-icon text-oxblood text-2xl font-light">+</span>
+          </summary>
+          <p class="mt-4 text-ink2 leading-relaxed">
+            No. Está escrito en español sencillo, pensado para catequistas y laicos comprometidos. Cada respuesta tiene cita bíblica + explicación corta + ejemplo práctico de cómo aplicarla en la catequesis. <strong>No necesitas seminario para entender.</strong>
+          </p>
+        </details>
+        <details class="bg-white rounded-2xl border border-ink/10 shadow-paper p-6 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-serif text-xl text-oxblood">¿Cuáles son las formas de pago?</span>
+            <span class="faq-icon text-oxblood text-2xl font-light">+</span>
+          </summary>
+          <p class="mt-4 text-ink2 leading-relaxed">
+            Aceptamos tarjeta de crédito o débito (con opción de hasta 6 mensualidades sin intereses), OXXO (pago en efectivo en cualquier tienda) y SPEI (transferencia bancaria inmediata). Procesado de forma segura por Kiwify.
+          </p>
+        </details>
+        <details class="bg-white rounded-2xl border border-ink/10 shadow-paper p-6 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-serif text-xl text-oxblood">¿Este manual es solo para catequistas formales de parroquia?</span>
+            <span class="faq-icon text-oxblood text-2xl font-light">+</span>
+          </summary>
+          <p class="mt-4 text-ink2 leading-relaxed">
+            No. Aunque está pensado especialmente para catequistas, también sirve para padres de familia que quieren formar a sus hijos en la fe, líderes de movimientos católicos (Renovación Carismática, Camino, Cursillos, Regnum Christi), seminaristas y cualquier laico que se haya enfrentado a la pregunta <span class="trigger">"¿y eso dónde está en la Biblia?"</span>.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FECHAMENTO EMOCIONAL ============ -->
+  <section class="relative bg-oxblood2 text-parchment py-24 md:py-32 overflow-hidden">
+    <div class="absolute inset-0 grain opacity-40 pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto px-5 relative text-center">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold/20 border border-gold/40 text-gold2 text-xs font-semibold uppercase tracking-widest mb-6">La Decisión</span>
+
+      <h2 class="font-serif text-3xl md:text-5xl leading-tight mb-10">
+        Hace 100 años, los Cristeros dieron la vida por la fe que hoy enseñamos
+      </h2>
+
+      <div class="space-y-7 text-lg leading-relaxed text-parchment/90 max-w-3xl mx-auto">
+        <p>
+          Entre 1926 y 1929, miles de hombres y mujeres mexicanos murieron defendiendo la fe católica. No tenían teología avanzada. No tenían seminarios. Lo que tenían era <strong>convicción</strong> — y el grito que retumbó en todo el país: <span class="trigger text-gold2">"¡Viva Cristo Rey!"</span>
+        </p>
+        <p>
+          Hoy la guerra es otra. No nos persiguen con armas. Nos preguntan, con un libro abierto: <span class="trigger">"¿y eso dónde está en la Biblia?"</span>
+        </p>
+
+        <p class="font-serif text-2xl md:text-4xl text-gold2 leading-snug py-8 border-y border-parchment/15">
+          Y cada vez que un catequista no responde, se pierde un alma que ellos murieron por defender.
+        </p>
+
+        <p>
+          Tú no necesitas dar la vida. Solo necesitas <strong>abrir el manual y aprender a responder.</strong>
+        </p>
+
+        <p>
+          Por <strong>$169 MXN</strong> — una sola vez, sin mensualidades — vas a recibir todo lo que necesitas para defender la fe con la Biblia en la mano.
+        </p>
+
+        <p class="italic text-parchment/85">
+          Es la decisión más fácil que vas a tomar hoy. Y puede ser la más importante para los catequizandos que vas a formar mañana.
+        </p>
+      </div>
+
+      <div class="font-serif text-2xl md:text-3xl text-gold2 my-12">
+        ¡Viva Cristo Rey! ¡Viva la Virgen de Guadalupe!
+      </div>
+
+      <a href="https://pay.kiwify.com/MFYTfd0" class="inline-block bg-parchment text-oxblood px-10 py-5 rounded-full font-semibold text-lg hover:bg-gold2 transition shadow-paper" onclick="fbq('track', 'InitiateCheckout', {value: 169.00, currency: 'MXN', content_name: 'Manual del Catequista Mexicano'});">
+        Quiero el Manual Ahora — $169 MXN
+      </a>
+
+      <p class="text-sm text-parchment/70 mt-5">
+        Pago seguro por Kiwify · Tarjeta · OXXO · SPEI · Garantía de 7 días
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-ink text-parchment/85">
+    <div class="max-w-6xl mx-auto px-5 py-16">
+      <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <span class="text-2xl text-gold2">✠</span>
+            <span class="font-serif text-xl text-parchment font-semibold">Apologistas <span class="text-gold2">del</span> Tepeyac</span>
+          </div>
+          <p class="text-parchment/65 leading-relaxed max-w-sm">
+            Apostolado de catequistas y laicos mexicanos comprometidos con la defensa de la fe católica.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-serif text-gold2 text-lg mb-4">Producto</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#manual" class="hover:text-gold2 transition">El Manual</a></li>
+            <li><a href="#bono" class="hover:text-gold2 transition">Bono Clase en Vivo</a></li>
+            <li><a href="#" class="hover:text-gold2 transition">Garantía</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-serif text-gold2 text-lg mb-4">Nosotros</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#nosotros" class="hover:text-gold2 transition">Quiénes Somos</a></li>
+            <li><a href="mailto:contacto@apologistasdeltepeyac.com" class="hover:text-gold2 transition">Contacto</a></li>
+            <li><a href="#" class="hover:text-gold2 transition">Línea Editorial</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-serif text-gold2 text-lg mb-4">Legal</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-gold2 transition">Política de Privacidad</a></li>
+            <li><a href="#" class="hover:text-gold2 transition">Términos de Uso</a></li>
+            <li><a href="#" class="hover:text-gold2 transition">Política de Reembolso</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 py-8 border-t border-parchment/15">
+        <div>
+          <h4 class="font-serif text-gold2 text-lg mb-2">Contacto</h4>
+          <p class="text-sm"><a href="mailto:contacto@apologistasdeltepeyac.com" class="hover:text-gold2 transition">contacto@apologistasdeltepeyac.com</a></p>
+          <p class="text-sm mt-1">🇲🇽 México</p>
+        </div>
+
+        <div class="bg-ink2/60 border border-parchment/10 rounded-2xl p-5">
+          <h4 class="font-serif text-parchment text-lg mb-1">Recibe respuestas bíblicas en tu correo</h4>
+          <p class="text-sm text-parchment/65 mb-3">Una objeción explicada cada semana. Sin spam.</p>
+          <form class="flex flex-col sm:flex-row gap-2" onsubmit="event.preventDefault();">
+            <input type="email" placeholder="tu correo electrónico" required
+              class="flex-1 px-4 py-2.5 rounded-full bg-parchment text-ink placeholder-ink2/60 text-sm focus:outline-none focus:ring-2 focus:ring-gold2" />
+            <button class="cta-primary px-5 py-2.5 rounded-full text-sm font-medium">Suscribirme</button>
+          </form>
+        </div>
+      </div>
+
+      <p class="text-center text-xs text-parchment/55 mt-8">
+        © 2026 Apologistas del Tepeyac. Todos los derechos reservados. <span class="text-gold2">¡Viva Cristo Rey!</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Custom Pixel Events -->
+  <script>
+    // ViewContent — dispara após 3s na página (sinaliza interesse real)
+    setTimeout(function() {
+      if (typeof fbq !== 'undefined') {
+        fbq('track', 'ViewContent', {
+          content_name: 'Manual del Catequista Mexicano',
+          content_category: 'Religion / Apologetica',
+          value: 169.00,
+          currency: 'MXN'
+        });
+      }
+    }, 3000);
+  </script>
+
+</body>
+</html>
